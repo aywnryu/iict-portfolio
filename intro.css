@@ -1,0 +1,14 @@
+/* Opening spotlight screen */
+#intro { position: fixed; inset: 0; z-index: 100; background: #531B24; cursor: pointer; }
+#intro.playing { background: transparent; }
+#intro canvas { display: block; }
+#intro .skip {
+  position: absolute; right: 24px; bottom: 20px; z-index: 1;
+  background: none; border: 0; cursor: pointer;
+  color: #E7D8C3; font: 12px "Rye", serif; letter-spacing: .08em;
+}
+html.intro-on { overflow: hidden; }
+html.no-intro #intro { display: none; }
+
+/* the homepage logo waits until the intro logo lands on it */
+html.intro-on .hero img { visibility: hidden; }

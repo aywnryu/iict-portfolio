@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yewon's Portfolio</title>
+  <meta name="claude:search" content="A portfolio of p5.js class projects shown as playing cards. After a spotlight intro the cards are dealt face down; hover or tap a card to flip it, then press it to open the project.">
+  <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Rye&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="intro.css">
+  <script>
+    // show the intro once per visit (add #intro to the address to force it)
+    (function () {
+      var seen = false;
+      try { seen = sessionStorage.getItem('introSeen'); } catch (e) {}
+      var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var root = document.documentElement;
+      root.className = (calm || (seen && location.hash !== '#intro')) ? 'no-intro' : 'intro-on';
+      if (!calm) root.classList.add('waiting-deal');
+    })();
+  </script>
+</head>
+<body>
+  <div id="intro"><button class="skip" type="button">Skip intro</button></div>
+
+  <header class="hero">
+    <h1><img src="images/logo.png" alt="Yewon's portfolio" width="1600" height="461"></h1>
+    <p>pick a card, any card</p>
+  </header>
+
+  <main>
+    <!-- To add a project: copy one <li>, then change the link, the front image and the label -->
+    <ul class="deck">
+      <li><a class="card" href="assignment1/index.html" aria-label="Assignment 1. Photo">
+        <span class="flipper"><img class="face back" src="images/cards/back.jpg" alt=""><img class="face front" src="images/cards/1.jpg" alt=""></span></a>
+        <span class="label">Assignment 1.<br>Photo</span></li>
+      <li><a class="card" href="assignment2/index.html" aria-label="Assignment 2. Random">
+        <span class="flipper"><img class="face back" src="images/cards/back.jpg" alt=""><img class="face front" src="images/cards/2.jpg" alt=""></span></a>
+        <span class="label">Assignment 2.<br>Random</span></li>
+      <li><a class="card" href="assignment3/index.html" aria-label="Assignment 3. Button">
+        <span class="flipper"><img class="face back" src="images/cards/back.jpg" alt=""><img class="face front" src="images/cards/3.jpg" alt=""></span></a>
+        <span class="label">Assignment 3.<br>Button</span></li>
+      <li><a class="card" href="assignment5/index.html" aria-label="Assignment 5. Data Visualization">
+        <span class="flipper"><img class="face back" src="images/cards/back.jpg" alt=""><img class="face front" src="images/cards/5.jpg" alt=""></span></a>
+        <span class="label">Assignment 5.<br>Data Visualization</span></li>
+      <li><a class="card" href="assignment6/index.html" aria-label="Assignment 6. What If It Existed">
+        <span class="flipper"><img class="face back" src="images/cards/back.jpg" alt=""><img class="face front" src="images/cards/6.jpg" alt=""></span></a>
+        <span class="label">Assignment 6.<br>What If It Existed</span></li>
+      <li><a class="card" href="https://codnjsh.github.io/1204/" aria-label="Team Project. MiKARAoke">
+        <span class="flipper"><img class="face back" src="images/cards/back.jpg" alt=""><img class="face front" src="images/cards/mikaraoke.jpg" alt=""></span></a>
+        <span class="label">Team Project.<br>MiKARAoke</span>
+        <a class="archive" href="mikaraoke/index.html">saved copy</a></li>
+    </ul>
+    <button class="reveal" type="button" aria-pressed="false">Reveal all</button>
+  </main>
+
+  <footer>
+    <span>유예원 · 정보문화기술입문</span>
+    <button class="replay" type="button">Replay intro</button>
+    <span>2026 — 2</span>
+  </footer>
+
+  <script src="curtains.js"></script>
+  <script src="cards.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.10.0/p5.min.js"></script>
+  <script src="intro.js"></script>
+</body>
+</html>

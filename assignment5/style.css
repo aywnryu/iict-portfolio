@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #100e19;
+  color: #f3eee9;
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+}
+
+.page-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 65px 40px 30px;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.eyebrow {
+  color: #b49acb;
+  font-size: 11px;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 7vw, 68px);
+  font-weight: 500;
+  letter-spacing: -1px;
+  color: #f4e9dd;
+  margin-bottom: 14px;
+}
+
+.subtitle {
+  font-family: 'Noto Sans KR', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: #c6a9d9;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #aaa3b2;
+  font-size: 13px;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-weight: 400;
+}
+
+.chart-section {
+  width: 100%;
+  background-color: #191624;
+  border: 1px solid #342b40;
+  border-radius: 14px;
+  padding: 15px;
+  overflow: hidden;
+}
+
+#canvas-container {
+  width: 100%;
+}
+
+canvas {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+}
+
+footer {
+  text-align: center;
+  margin-top: 25px;
+  color: #777181;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 600px) {
+  .page-container {
+    padding: 40px 12px 25px;
+  }
+
+  .chart-section {
+    padding: 5px;
+  }
+
+  .subtitle {
+    font-size: 17px;
+  }
+
+  .description {
+    font-size: 11px;
+  }
+}
