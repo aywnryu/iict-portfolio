@@ -1,0 +1,6 @@
+---
+layout: report
+title: 과제 목록
+---
+{% capture readme %}{% include_relative README.md %}{% endcapture %}
+{{ readme | replace: '.md)', '.html)' | replace: 'https://aywnryu.github.io/iict-portfolio/', './' | markdownify }}

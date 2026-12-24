@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} · 유예원의 포트폴리오</title>
+  <style>
+    body { max-width: 48rem; margin: auto; padding: 2rem 5vw 5rem; background: #fff9ee; color: #352323; font: 1rem/1.85 system-ui, sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+    nav { border-bottom: 1px solid #c9ad95; padding-bottom: 1rem; }
+    h1, h2, a { color: #792737; }
+    h1 { line-height: 1.35; font-size: clamp(1.6rem, 5vw, 2.2rem); }
+    a { text-underline-offset: .2em; }
+    img { display: block; max-width: 100%; max-height: 80vh; margin: 1.5rem auto; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: .7rem .35rem; border-bottom: 1px solid #decbb8; }
+    td:last-child { white-space: nowrap; }
+    pre { overflow: auto; background: #f2e7d8; padding: 1rem; }
+  </style>
+</head>
+<body>
+  <nav><a href="{{ '/index.html' | relative_url }}">첫 화면</a>{% if page.project %} · <a href="{{ '/reports.html' | relative_url }}">과제 목록</a> · <a href="{{ page.project | relative_url }}">작품 보기</a>{% endif %}</nav>
+  <main>{{ content }}</main>
+</body>
+</html>
